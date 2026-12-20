@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CornfieldLabs CHRONOS ∞ | The Master Archive</title>
+<style>
+:root{color-scheme:dark;--bg:#101720;--panel:#1b2532;--line:#354355;--text:#edf3f8;--muted:#aebdcc;--green:#9ed9b1;--amber:#edc27d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:24px 16px 50px}
+header{border-bottom:1px solid var(--line);padding:18px 0}
+h1{font-size:clamp(2rem,6vw,3.3rem);line-height:1.1}
+h2{font-size:1.45rem;margin:26px 0 10px}
+p{max-width:86ch}
+a{color:#a1d8ff}
+section,.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+.cards .card{margin:0}
+.metric{display:block;color:var(--green);font-size:1.8rem;font-weight:700}
+.muted,small{color:var(--muted)}
+.note{border-left:4px solid var(--amber);padding:10px 14px;background:#2b251d;color:#ffe4b0}
+label{display:block;font-weight:650;margin:12px 0}
+input[type=range]{width:100%;accent-color:var(--green)}
+output{color:var(--green);font-weight:700}
+.number{font-family:ui-monospace,monospace;overflow-wrap:anywhere;font-size:1.08rem}
+.scroll{overflow:auto}
+table{width:100%;border-collapse:collapse;min-width:460px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--muted)}
+code{font-family:ui-monospace,monospace;overflow-wrap:anywhere}
+footer{margin:30px 0;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="muted">CornfieldLabs LLC · Robert W. Jones · December 2026</p>
+<h1>CHRONOS ∞</h1>
+<h2>The Master Archive</h2>
+<p>Recursive computation, certified representation regeneration and the conservation of mathematical structure.</p>
+<p><a href="./">Bubble Growth Frontier</a> · <a href="https://github.com/cornfieldlabsllc/CornfieldLabs-LEAN-INFINITY/releases">Research archives</a></p>
+</header>
+<p class="note">Research boundary: This page documents mathematical and computational experiments, not physical time manipulation or a proof of P = NP. Universal polynomial-time closure and complete Lean verification remain open.</p>
+
+<div class="cards">
+<div class="card"><small>Master archive</small><span class="metric">188 MB</span>December 19, 2026</div>
+<div class="card"><small>CHRONOS XXIV expressions</small><span class="metric">31,520</span>Enumerated finite syntax trees</div>
+<div class="card"><small>Stored Boolean rewrites</small><span class="metric">11,048</span>Not independent novel laws</div>
+<div class="card"><small>Rewrite replay checks</small><span class="metric">44,192</span>Zero mismatches</div>
+</div>
+
+<h2>1. Mathematical research lineage</h2>
+<section>
+<p>The master archive preserves the original CHRONOS 13.0 completed release and its historical archive lineage, together with the recovered standalone files for CHRONOS XX–XXIV.</p>
+<p class="note">Recovery boundary: The master archive's README records that original standalone files for generations XIV–XIX are absent from this collection. No missing generation is fabricated.</p>
+<div class="scroll"><table>
+<thead><tr><th>Generation</th><th>Research focus</th><th>Recorded evidence</th></tr></thead>
+<tbody>
+<tr><td>13.0</td><td>Regenerative closure and existential projection</td><td>14/16 selected cases resolved; 1,708 semantic modules</td></tr>
+<tr><td>XX</td><td>Exact signed-cube conservation and unit certificates</td><td>59,388 energy checks; 455 recorded random UNSAT certificates</td></tr>
+<tr><td>XXI</td><td>Exact projection and representation growth</td><td>16,000 projection checks; 70 random cases grew</td></tr>
+<tr><td>XXII</td><td>Factorized projection</td><td>16,000 projection checks, zero mismatches</td></tr>
+<tr><td>XXIII</td><td>Shared expression graphs</td><td>12,800 semantic checks, zero mismatches</td></tr>
+<tr><td>XXIV</td><td>Boolean rewrite discovery</td><td>84 distinct observed three-variable truth-table classes; 11,048 rewrite records</td></tr>
+</tbody>
+</table></div>
+<p class="muted">CHRONOS XX's signed-cube merger did not resolve its 11 chain cases. A separate unit-propagation implementation verified chains up to 10,000 variables. These are distinct computational experiments.</p>
+</section>
+
+<h2>2. Regenerative closure</h2>
+<section>
+<p>CHRONOS 13 compares certified local existential projection and reusable macros with its inherited solver baselines on a selected experimental suite.</p>
+<div class="scroll"><table>
+<thead><tr><th>Architecture</th><th>Decisions</th><th>Selected cases</th></tr></thead>
+<tbody><tr><td>CHRONOS 13</td><td>14</td><td>16</td></tr><tr><td>CHRONOS 12</td><td>12</td><td>16</td></tr><tr><td>OG native kernel</td><td>10</td><td>16</td></tr></tbody>
+</table></div>
+<p>One structured holdout reduced 7,680 clauses to 768, from 33,792 literal occurrences to 2,304, with 192 exact modules. The random 400-variable control remained unresolved after 719 admitted clauses.</p>
+<p class="muted">These are archived, selected-case results, not a fresh standardized competition or a universal speedup. Projection preserves satisfiability, not necessarily model counts.</p>
+</section>
+
+<h2>3. Factorized projection: CHRONOS XXII</h2>
+<section>
+<p>For two clause groups P and Q connected through a private Boolean pivot, exact existential elimination gives (AND P) OR (AND Q). Expanding that expression may create a cross-product of clauses. Keeping the factored representation avoids this particular expansion.</p>
+<label for="scale">Scale k = <output id="k">1000000</output></label>
+<input type="range" id="scale" min="1" max="6" value="6">
+<p>Expanded literal occurrences, 2k²:<br><span class="number" id="expanded"></span></p>
+<p>Factored structural cost proxy, 4k+1:<br><span class="number" id="factored"></span></p>
+<p>Expansion-to-proxy ratio: <output id="ratio"></output></p>
+<p class="muted">The two costs are representation measures, not measured solver running times. This is the algebraic connection to the two-region Bubble Growth Frontier.</p>
+</section>
+
+<h2>4. Shared mathematical structure: CHRONOS XXIII</h2>
+<section>
+<p>Repeatedly form (R AND x) OR (R AND NOT x), which is semantically equal to R. A shared directed expression graph keeps earlier R nodes instead of duplicating the whole expression.</p>
+<label for="depth">Expression depth d = <output id="d">128</output></label>
+<input type="range" id="depth" min="1" max="128" value="128">
+<p>Shared graph nodes, 5d+1: <output id="dag"></output></p>
+<p>Expanded syntax tree nodes, 7·2^d−6:<br><span id="tree" class="number"></span></p>
+<p class="muted">The recurrence is for this constructed expression family. It is not a universal polynomial bound on arbitrary formula transformations.</p>
+</section>
+
+<h2>5. Boolean rewrite laboratory: CHRONOS XXIV</h2>
+<section>
+<p>Each discovered rewrite is verified by evaluating both sides on every assignment to the two formal placeholders. The 11,048 stored records include variations of familiar Boolean identities, not 11,048 independent novel theorems.</p>
+<label for="law">Choose an illustrative identity</label>
+<select id="law">
+<option value="0">a ∧ ¬a = 0</option>
+<option value="1">a ∨ ¬a = 1</option>
+<option value="2">a ∧ (a ∨ b) = a</option>
+<option value="3">a ∨ (a ∧ b) = a</option>
+</select>
+<div class="scroll"><table><thead><tr><th>a</th><th>b</th><th>Left expression</th><th>Right expression</th><th>Match</th></tr></thead><tbody id="truth"></tbody></table></div>
+</section>
+
+<h2>6. Archive integrity and verification</h2>
+<section>
+<p><strong>Original archive:</strong> CORNFIELDLABS_CHRONOS_MASTER_ARCHIVE.zip</p>
+<p><strong>Exact bytes:</strong> 187,939,638</p>
+<p><strong>SHA-256:</strong><br><code>2bd03a4b8816e19c9193688f3d0a5dc4135c907300a769b2367117b259f7c984</code></p>
+<p>All 14 manifest-listed files and the ZIP integrity checks passed. All 11,048 stored rewrite records were independently re-evaluated in 44,192 scalar truth-table checks. The archived XXII and XXIII scaling formulas also matched their recorded data.</p>
+<p>Full historical solver reproduction and Lean compilation were not performed for this whitepaper. The original master archive remains unchanged.</p>
+</section>
+
+<footer>🌽 CornfieldLabs: Where computational ideas grow.<br>Copyright © 2026 Robert W. Jones | CornfieldLabs LLC. Research archive and historical materials retain their respective licensing.</footer>
+</main>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const fmt=x=>x.toLocaleString("en-US");
+function scale(){
+ let k=10n**BigInt($("scale").value),e=2n*k*k,f=4n*k+1n;
+ $("k").textContent=fmt(k);
+ $("expanded").textContent=fmt(e);
+ $("factored").textContent=fmt(f);
+ $("ratio").textContent=(Number(e)/Number(f)).toLocaleString("en-US",{maximumFractionDigits:2})+"×";
+}
+function depth(){
+ let d=BigInt($("depth").value);
+ $("d").textContent=d;
+ $("dag").textContent=fmt(5n*d+1n);
+ $("tree").textContent=fmt(7n*(1n<<d)-6n);
+}
+function truth(){
+ let t=Number($("law").value),rows="";
+ for(let a of [false,true])for(let b of [false,true]){
+  let l=[a&&!a,a||!a,a&&(a||b),a||(a&&b)][t];
+  let r=[false,true,a,a][t];
+  rows+="<tr><td>"+Number(a)+"</td><td>"+Number(b)+"</td><td>"+Number(l)+"</td><td>"+Number(r)+"</td><td>"+(l===r?"PASS":"FAIL")+"</td></tr>";
+ }
+ $("truth").innerHTML=rows;
+}
+$("scale").addEventListener("input",scale);
+$("depth").addEventListener("input",depth);
+$("law").addEventListener("change",truth);
+scale();depth();truth();
+</script>
+</body>
+</html>
